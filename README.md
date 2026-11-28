@@ -43,24 +43,22 @@ Milo-AI-Daily-Coach/
 ├── milo_history.db           # Banco relacional SQLite com o log de check-ins
 └── README.md                 # Documentação do projeto
 
-```
 ## 🚀 Como Configurar e Executar
-1. **Painel Web (Local ou GitHub Pages)
-Abra o arquivo index.html diretamente em qualquer navegador moderno ou publique via GitHub Pages (`Settings > Pages > Branch: main`). No iPhone/Android, basta usar "Adicionar à Tela de Início" para instalar como aplicativo.
 
-2. **Bot Matinal no Telegram (`milo_bot.py`)
-Configure as seguintes variáveis de ambiente (ou Repository Secrets no GitHub Actions):
+1. **Painel Web (Local ou GitHub Pages)**  
+Abra o arquivo `index.html` diretamente em qualquer navegador moderno ou publique via **GitHub Pages** (`Settings > Pages > Branch: main`). No iPhone/Android, basta usar **"Adicionar à Tela de Início"** para instalar como aplicativo.
 
-TELEGRAM_BOT_TOKEN: Token do seu bot gerado pelo @BotFather.
-
-TELEGRAM_CHAT_ID: ID do seu chat no Telegram.
-
-GEMINI_API_KEY (opcional): Chave da API do Google AI Studio.
+2. **Bot Matinal no Telegram (`milo_bot.py`)**  
+Configure as seguintes variáveis de ambiente (ou *Repository Secrets* no GitHub Actions):
+- `TELEGRAM_BOT_TOKEN`: Token do seu bot gerado pelo `@BotFather`.
+- `TELEGRAM_CHAT_ID`: ID do seu chat no Telegram.
+- `GEMINI_API_KEY` *(opcional)*: Chave da API do Google AI Studio.
 
 Para testar localmente:
-
+```bash
 pip install requests
 python milo_bot.py
+```
 
 ## 👩‍💻 Autora
 Tatiani Cristina Dalevedove — Engenheira de Produção & Cientista de Dados
