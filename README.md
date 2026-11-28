@@ -42,6 +42,7 @@ Milo-AI-Daily-Coach/
 ├── milo_bot.py               # Pipeline Python (Gemini API + Telegram + SQLite)
 ├── milo_history.db           # Banco relacional SQLite com o log de check-ins
 └── README.md                 # Documentação do projeto
+```
 
 ## 🚀 Como Configurar e Executar
 
