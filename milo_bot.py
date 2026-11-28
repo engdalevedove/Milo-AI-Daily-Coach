@@ -47,11 +47,11 @@ def gerar_mensagem_milo() -> tuple[str, str]:
         "e qual é o principal plano ou micro-passo que ela quer realizar hoje."
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_API_KEY}"
     payload = {"contents": [{"parts": [{"text": prompt}]}]}
 
     try:
-        resp = requests.post(url, json=payload, timeout=20)
+        resp = requests.post(url, json=payload, timeout=45)
         resp.raise_for_status()
         texto = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
         return texto, "gemini-2.5-flash"
